@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人主頁 | JT</title>
+    <!-- 字體與圖示 (使用繁體中文思源黑體) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 背景層 -->
+    <div class="fixed-bg"></div>
+
+    <!-- 導覽列 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">SBBDOG</a>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">首頁</a></li>
+                <li><a href="#about" class="nav-link">關於我</a></li>
+                <li><a href="#projects" class="nav-link">精選專案</a></li>
+                <li><a href="#skills" class="nav-link">技能清單</a></li>
+                <li><a href="#contact" class="nav-link">聯絡我</a></li>
+            </ul>
+            <div class="nav-btns">
+                <button id="theme-toggle" title="切換主題"><i class="fas fa-moon"></i></button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 英雄區域 -->
+        <section id="hero" class="hero-section">
+            <div class="glass-card hero-content">
+                <div class="avatar-wrapper">
+                    <img src="images/648758758_766330032966643_6167132756051601737_n.jpg" alt="Avatar" class="avatar">
+                </div>
+                <h1>HI，我是 <span class="highlight">JT</span></h1>
+                <p class="subtitle">全端工程師 / 設計愛好者 / 終身學習者</p>
+                <p class="description">專注於打造優雅的數位體驗，探索技術與藝術的邊界。</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">查看專案</a>
+                    <a href="#contact" class="btn btn-outline">聯絡我</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 關於我區域 -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">關於我</h2>
+                <div class="about-grid">
+                    <div class="glass-card about-info">
+                        <h3>個人簡介</h3>
+                        <p>我是一名擁有多年開發經驗的工程師，熱衷於使用最新技術解決複雜問題。我喜歡在簡潔的設計與強大的功能之間尋找完美平衡。</p>
+                        <div class="tags">
+                            <span class="tag"># 股票專家</span>
+                            <span class="tag"># 遊戲製作</span>
+                            <span class="tag"># 開源專案</span>
+                            <span class="tag"># TAIWAN</span>
+                        </div>
+                    </div>
+                    <div class="glass-card timeline">
+                        <h3>經歷時間軸</h3>
+                        <div class="timeline-item">
+                            <span class="time">2025 - 至今</span>
+                            <p>零股大股東 @ TSMC</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time">2024 - 2026</span>
+                            <p>電機工程碩士 @ 國立中興大學</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time">2020 - 2024</span>
+                            <p>電機工程學士 @ 國立中興大學</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 專案區域 -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">精選專案</h2>
+                <div class="filter-btns">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="web">網頁開發</button>
+                    <button class="filter-btn" data-filter="app">行動 App</button>
+                    <button class="filter-btn" data-filter="design">介面設計</button>
+                </div>
+                <div class="project-grid">
+                    <div class="project-card glass-card" data-category="web">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Project 1">
+                        <div class="project-info">
+                            <h4>電商平台重構</h4>
+                            <p>使用 React + Node.js 實現的高性能平台</p>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card" data-category="app">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Project 2">
+                        <div class="project-info">
+                            <h4>健康追蹤 App</h4>
+                            <p>Flutter 開發的跨平台行動應用</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 社群卡片 -->
+        <section class="section">
+            <div class="container">
+                <div class="social-grid">
+                    <a href="https://github.com" target="_blank" class="social-card glass-card">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="#" class="social-card glass-card">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="social-card glass-card">
+                        <i class="fab fa-facebook"></i>
+                        <span>Facebook</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 技能展示 -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">技能清單</h2>
+                <div class="skills-grid">
+                    <div class="skill-item glass-card"><i class="fab fa-html5"></i><span>HTML5</span></div>
+                    <div class="skill-item glass-card"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                    <div class="skill-item glass-card"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                    <div class="skill-item glass-card"><i class="fab fa-react"></i><span>React</span></div>
+                    <div class="skill-item glass-card"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                    <div class="skill-item glass-card"><i class="fab fa-python"></i><span>Python</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 聯絡區域 -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="glass-card contact-wrapper">
+                    <h2 class="section-title">聯絡我</h2>
+                    <p>對合作感興趣或有任何疑問嗎？歡迎透過以下方式與我聯繫：</p>
+                    <div class="contact-btns">
+                        <button class="btn btn-primary" onclick="openModal('line')"><i class="fab fa-line"></i> 加入 LINE</button>
+                        <button class="btn btn-primary" onclick="openModal('qq')"><i class="fab fa-qq"></i> QQ (其他)</button>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jtttttme@gmail.com" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-envelope"></i> 電子郵件
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <p>&copy; 2026 JT. 版權所有. 使用 <i class="fas fa-heart"></i> 精心打造</p>
+    </footer>
+
+    <!-- 模態框 (彈窗) -->
+    <div id="modal" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <span class="close-modal">&times;</span>
+            <h3 id="modal-title">掃碼聯絡</h3>
+            <div class="qr-placeholder">
+                <img id="qr-img" src="" alt="QR Code">
+            </div>
+            <p>請掃描行動條碼，將我加為好友</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
